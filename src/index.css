@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@theme {
+  /*----- Colors -----*/
+
+  /* Neutral */
+  --color-neutral-900: #12131a;
+  --color-neutral-800: #21222c;
+  --color-neutral-700: #2a2b37;
+  --color-neutral-600: #404254;
+  --color-neutral-200: #e4e4ef;
+  --color-neutral-100: #f2f2f7;
+  --color-neutral-0: #ffffff;
+
+  /* Purple / Blue (based on naming in the image) */
+  --color-blue-400: #d3a0fa;
+  --color-blue-500: #c27cf8;
+
+  /* Yellow */
+  --color-yellow-500: #ff9f00;
+
+  /* Orange */
+  --color-orange-500: #feb159;
+  --color-orange-800: #da3701;
+}
+
+:root {
+  /*----- Font-weight -----*/
+  --fw-bold: 700;
+  --fw-semi-bold: 600;
+  --fw-regular: 400;
+
+  /*----- Spacing -----*/
+
+  --spacing-0: 0px;
+  --spacing-025: 2px;
+  --spacing-050: 4px;
+  --spacing-075: 6px;
+  --spacing-100: 8px;
+  --spacing-150: 12px;
+  --spacing-200: 16px;
+  --spacing-250: 20px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+  --spacing-600: 48px;
+  --spacing-800: 64px;
+  --spacing-1000: 80px;
+
+  /*----- Radius -----*/
+
+  --radius-0: 0px;
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-20: 20px;
+  --radius-24: 24px;
+  --radius-full: 9999px;
+
+  /* Font sizes */
+  --fs-1: 64px; /* Text Preset 1 (Desktop) */
+  --fs-1-mobile: 40px; /* Text Preset 1 (Mobile) */
+
+  --fs-2: 24px; /* Text Preset 2 */
+  --fs-3: 20px; /* Text Preset 3 */
+  --fs-4: 16px; /* Text Preset 4 */
+}
+
+body {
+  background-image: url(/src/assets/images/bg-light-theme.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'DM Sans', sans-serif;
+  transition: background-image 0.3s ease;
+}
+
+.dark body {
+  background-image: url(/src/assets/images/bg-dark-theme.png);
+}
+
+h1 {
+  font-weight: var(--fw-bold);
+}
+
+/* Remove number input spinners for Chrome, Safari, Edge */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Remove number input spinners for Firefox */
+input[type='number'] {
+  -moz-appearance: textfield;
+}
